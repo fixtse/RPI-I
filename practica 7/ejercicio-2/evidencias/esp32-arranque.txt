@@ -1,0 +1,6 @@
+Connected to ESP32 on /dev/ttyUSB0:
+Hash of data verified.
+Hash of data verified.
+I (1226) EXAMPLE: net_idx: 0x0000, addr: 0x0008
+I (1246) EXAMPLE: Restore, net_idx 0x0000, app_idx 0x0000, onoff 0, tid 0x06
+I (1266) EXAMPLE: BLE Mesh Node initialized

@@ -1,0 +1,4 @@
+I (44196) BOARD: tap cb (RELEASE)
+I (48516) BOARD: tap cb (RELEASE)
+I (87166) BOARD: tap cb (RELEASE)
+I (90406) BOARD: tap cb (RELEASE)

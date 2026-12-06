@@ -1,0 +1,24 @@
+I (74242) EXAMPLE: event 0x00, opcode 0x8203, src 0x0001, dst 0xc000
+I (74242) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (74242) EXAMPLE: Recv onoff message (group 0xc000), element index 0, onoff ON
+I (74252) EXAMPLE: event 0x02, opcode 0x8203, src 0x0001, dst 0xc000
+I (74252) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_RECV_SET_MSG_EVT
+I (74262) EXAMPLE: Recv onoff message (group 0xc000), element index 1, onoff ON
+I (74272) EXAMPLE: event 0x02, opcode 0x8203, src 0x0001, dst 0xc000
+I (74282) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_RECV_SET_MSG_EVT
+I (74282) EXAMPLE: Recv onoff message (group 0xc000), element index 2, onoff ON
+I (79492) EXAMPLE: event 0x00, opcode 0x8203, src 0x0001, dst 0xc000
+I (79492) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (79492) EXAMPLE: Recv onoff message (group 0xc000), element index 0, onoff OFF
+I (79502) EXAMPLE: event 0x02, opcode 0x8203, src 0x0001, dst 0xc000
+I (79502) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_RECV_SET_MSG_EVT
+I (79512) EXAMPLE: Recv onoff message (group 0xc000), element index 1, onoff OFF
+I (79522) EXAMPLE: event 0x02, opcode 0x8203, src 0x0001, dst 0xc000
+I (79532) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_RECV_SET_MSG_EVT
+I (79542) EXAMPLE: Recv onoff message (group 0xc000), element index 2, onoff OFF
+I (87212) EXAMPLE: event 0x00, opcode 0x8203, src 0x0008, dst 0xffff
+I (87212) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (87222) EXAMPLE: Recv onoff message (broadcast), element index 0, onoff OFF
+I (90482) EXAMPLE: event 0x00, opcode 0x8203, src 0x0008, dst 0xffff
+I (90482) EXAMPLE: ESP_BLE_MESH_GENERIC_SERVER_STATE_CHANGE_EVT
+I (90492) EXAMPLE: Recv onoff message (broadcast), element index 0, onoff ON

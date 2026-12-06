@@ -1,0 +1,94 @@
+2026-12-06T23:13:04.127+01:00 ESP-ROM:esp32s3-20210327
+2026-12-06T23:13:04.129+01:00 Build:Mar 27 2021
+2026-12-06T23:13:04.135+01:00 rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+2026-12-06T23:13:04.135+01:00 SPIWP:0xee
+2026-12-06T23:13:04.138+01:00 mode:DIO, clock div:1
+2026-12-06T23:13:04.140+01:00 load:0x3fce2820,len:0x14f0
+2026-12-06T23:13:04.141+01:00 load:0x403c8700,len:0xde4
+2026-12-06T23:13:04.143+01:00 load:0x403cb700,len:0x2f58
+2026-12-06T23:13:04.147+01:00 entry 0x403c8904
+2026-12-06T23:13:04.150+01:00 I (24) boot: ESP-IDF v6.1 2nd stage bootloader
+2026-12-06T23:13:04.155+01:00 I (25) boot: compile time Dec  6 2026 23:11:04
+2026-12-06T23:13:04.158+01:00 I (25) boot: Multicore bootloader
+2026-12-06T23:13:04.161+01:00 I (25) boot: chip revision: v0.2
+2026-12-06T23:13:04.163+01:00 I (27) boot: efuse block revision: v1.3
+2026-12-06T23:13:04.169+01:00 I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+2026-12-06T23:13:04.172+01:00 I (35) boot.esp32s3: SPI Mode       : DIO
+2026-12-06T23:13:04.175+01:00 I (39) boot.esp32s3: SPI Flash Size : 2MB
+2026-12-06T23:13:04.180+01:00 I (42) boot: Enabling RNG early entropy source...
+2026-12-06T23:13:04.183+01:00 I (47) boot: Partition Table:
+2026-12-06T23:13:04.189+01:00 I (50) boot: ## Label            Usage          Type ST Offset   Length
+2026-12-06T23:13:04.197+01:00 I (56) boot:  0 phy_init         RF data          01 01 0000f000 00001000
+2026-12-06T23:13:04.202+01:00 I (62) boot:  1 factory          factory app      00 00 00010000 00177000
+2026-12-06T23:13:04.208+01:00 I (69) boot:  2 nvs              WiFi data        01 02 00190000 00006000
+2026-12-06T23:13:04.211+01:00 I (75) boot: End of partition table
+2026-12-06T23:13:04.220+01:00 I (79) esp_image: segment 0: paddr=00010020 vaddr=3c090020 size=2a454h (173140) map
+2026-12-06T23:13:04.247+01:00 I (118) esp_image: segment 1: paddr=0003a47c vaddr=3fc96e00 size=04ba8h ( 19368) load
+2026-12-06T23:13:04.255+01:00 I (122) esp_image: segment 2: paddr=0003f02c vaddr=40374000 size=00fech (  4076) load
+2026-12-06T23:13:04.263+01:00 I (124) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=84bb4h (543668) map
+2026-12-06T23:13:04.359+01:00 I (228) esp_image: segment 4: paddr=000c4bdc vaddr=40374fec size=11d4ch ( 73036) load
+2026-12-06T23:13:04.375+01:00 I (245) esp_image: segment 5: paddr=000d6930 vaddr=50000000 size=00024h (    36) load
+2026-12-06T23:13:04.381+01:00 I (254) boot: Loaded app from partition at offset 0x10000
+2026-12-06T23:13:04.387+01:00 I (254) boot: Disabling RNG early entropy source...
+2026-12-06T23:13:04.390+01:00 I (264) cpu_start: Multicore app
+2026-12-06T23:13:04.401+01:00 I (272) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+2026-12-06T23:13:04.404+01:00 I (273) cpu_start: Pro cpu start user code
+2026-12-06T23:13:04.407+01:00 I (273) cpu_start: cpu freq: 160000000 Hz
+2026-12-06T23:13:04.413+01:00 I (275) app_init: Application information:
+2026-12-06T23:13:04.416+01:00 I (279) app_init: Project name:     sensor_server
+2026-12-06T23:13:04.421+01:00 I (283) app_init: App version:      b2cab8c
+2026-12-06T23:13:04.426+01:00 I (287) app_init: Compile time:     Dec  6 2026 23:11:10
+2026-12-06T23:13:04.429+01:00 I (292) app_init: ELF file SHA256:  15e50ab8a...
+2026-12-06T23:13:04.432+01:00 I (296) app_init: ESP-IDF:          v6.1
+2026-12-06T23:13:04.438+01:00 I (300) efuse_init: Min chip rev:     v0.0
+2026-12-06T23:13:04.440+01:00 I (304) efuse_init: Max chip rev:     v0.99
+2026-12-06T23:13:04.446+01:00 I (308) efuse_init: Chip rev:         v0.2
+2026-12-06T23:13:04.452+01:00 I (312) heap_init: Initializing. RAM available for dynamic allocation:
+2026-12-06T23:13:04.457+01:00 I (318) heap_init: At 3FCA2C30 len 00046AE0 (282 KiB): RAM
+2026-12-06T23:13:04.463+01:00 I (323) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+2026-12-06T23:13:04.466+01:00 I (328) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+2026-12-06T23:13:04.472+01:00 I (333) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+2026-12-06T23:13:04.477+01:00 I (340) spi_flash: detected chip: generic
+2026-12-06T23:13:04.480+01:00 I (342) spi_flash: flash io: dio
+2026-12-06T23:13:04.491+01:00 W (345) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+2026-12-06T23:13:04.497+01:00 I (358) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+2026-12-06T23:13:04.505+01:00 I (364) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+2026-12-06T23:13:04.508+01:00 I (371) coexist: coex firmware version: a830d28
+2026-12-06T23:13:04.513+01:00 I (375) coexist: coexist rom version e7ae62f
+2026-12-06T23:13:04.516+01:00 I (379) main_task: Started on CPU0
+2026-12-06T23:13:04.519+01:00 I (389) main_task: Calling app_main()
+2026-12-06T23:13:04.522+01:00 I (389) EXAMPLE: Initializing...
+2026-12-06T23:13:04.578+01:00 I (449) BLE_INIT: BT controller compile version [51d9dfd]
+2026-12-06T23:13:04.583+01:00 I (449) BLE_INIT: Using main XTAL as clock source
+2026-12-06T23:13:04.592+01:00 I (449) BLE_INIT: Feature Config, ADV:1, BLE_50:0, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1
+2026-12-06T23:13:04.595+01:00 I (459) BLE_INIT: Bluetooth MAC: 80:b5:4e:db:ce:32
+2026-12-06T23:13:04.600+01:00 I (459) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10
+2026-12-06T23:13:04.611+01:00 W (469) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration
+2026-12-06T23:13:04.637+01:00 I (499) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)
+2026-12-06T23:13:04.887+01:00 I (759) EXAMPLE: ESP_BLE_MESH_PROV_REGISTER_COMP_EVT, err_code 0
+2026-12-06T23:13:04.897+01:00 I (769) EXAMPLE: ESP_BLE_MESH_NODE_PROV_ENABLE_COMP_EVT, err_code 0
+2026-12-06T23:13:04.900+01:00 I (769) EXAMPLE: BLE Mesh sensor server initialized
+2026-12-06T23:13:04.905+01:00 I (769) main_task: Returned from app_main()
+2026-12-06T23:13:04.968+01:00 I (839) EXAMPLE: ESP_BLE_MESH_NODE_PROV_LINK_OPEN_EVT, bearer PB-ADV
+2026-12-06T23:13:07.177+01:00 I (3049) EXAMPLE: ESP_BLE_MESH_NODE_PROV_COMPLETE_EVT
+2026-12-06T23:13:07.182+01:00 I (3049) EXAMPLE: net_idx 0x000, addr 0x0006
+2026-12-06T23:13:07.187+01:00 I (3049) EXAMPLE: flags 0x00, iv_index 0x00000000
+2026-12-06T23:13:07.417+01:00 I (3289) EXAMPLE: ESP_BLE_MESH_NODE_PROV_LINK_CLOSE_EVT, bearer PB-ADV
+2026-12-06T23:13:07.903+01:00 I (3779) EXAMPLE: ESP_BLE_MESH_MODEL_OP_APP_KEY_ADD
+2026-12-06T23:13:07.908+01:00 I (3779) EXAMPLE: net_idx 0x0000, app_idx 0x0000
+2026-12-06T23:13:08.087+01:00 I (3959) EXAMPLE: ESP_BLE_MESH_MODEL_OP_MODEL_APP_BIND
+2026-12-06T23:13:08.095+01:00 I (3959) EXAMPLE: elem_addr 0x0006, app_idx 0x0000, cid 0xffff, mod_id 0x1100
+2026-12-06T23:13:08.228+01:00 I (4099) EXAMPLE: ESP_BLE_MESH_MODEL_OP_MODEL_APP_BIND
+2026-12-06T23:13:08.236+01:00 I (4099) EXAMPLE: elem_addr 0x0006, app_idx 0x0000, cid 0xffff, mod_id 0x1101
+2026-12-06T23:13:33.468+01:00 I (29339) EXAMPLE: Sensor server, event 1, src 0x0001, dst 0x0006, model_id 0x1100
+2026-12-06T23:13:33.474+01:00 I (29339) EXAMPLE: ESP_BLE_MESH_MODEL_OP_SENSOR_DESCRIPTOR_GET
+2026-12-06T23:13:33.481+01:00 I (29339) Sensor Descriptor: 56 00 00 00 00 00 00 00 5b 00 00 00 00 00 00 00
+2026-12-06T23:13:36.418+01:00 I (32289) EXAMPLE: Sensor server, event 1, src 0x0001, dst 0x0006, model_id 0x1101
+2026-12-06T23:13:36.424+01:00 I (32289) EXAMPLE: ESP_BLE_MESH_MODEL_OP_SENSOR_CADENCE_GET
+2026-12-06T23:13:40.965+01:00 I (36839) EXAMPLE: Sensor server, event 1, src 0x0001, dst 0x0006, model_id 0x1101
+2026-12-06T23:13:40.972+01:00 I (36839) EXAMPLE: ESP_BLE_MESH_MODEL_OP_SENSOR_SETTINGS_GET
+2026-12-06T23:13:48.768+01:00 I (44639) EXAMPLE: Sensor server, event 1, src 0x0001, dst 0x0006, model_id 0x1100
+2026-12-06T23:13:48.773+01:00 I (44639) EXAMPLE: ESP_BLE_MESH_MODEL_OP_SENSOR_GET
+2026-12-06T23:13:48.777+01:00 I (44639) Sensor Data: c0 0a 28 60 0b 3c
+2026-12-06T23:13:55.758+01:00 I (51629) EXAMPLE: Sensor server, event 1, src 0x0001, dst 0x0006, model_id 0x1100
+2026-12-06T23:13:55.764+01:00 I (51629) EXAMPLE: ESP_BLE_MESH_MODEL_OP_SENSOR_SERIES_GET

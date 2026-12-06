@@ -1,0 +1,80 @@
+2026-12-06T23:12:15.996+01:00 I (110) esp_image: segment 1: paddr=00039020 vaddr=3fc91000 sizeESP-ROM:esp32c3-api1-20210207
+2026-12-06T23:12:15.996+01:00 Build:Feb  7 2021
+2026-12-06T23:12:15.997+01:00 rst:0x15 (USB_UART_CHIP_RESET),boot:0xc (SPI_FAST_FLASH_BOOT)
+2026-12-06T23:12:15.997+01:00 Saved PC:0x40389b7a
+2026-12-06T23:12:15.998+01:00 SPIWP:0xee
+2026-12-06T23:12:15.999+01:00 mode:DIO, clock div:1
+2026-12-06T23:12:16.001+01:00 load:0x3fcd5830,len:0x155c
+2026-12-06T23:12:16.004+01:00 load:0x403cbf10,len:0xd10
+2026-12-06T23:12:16.007+01:00 load:0x403ce710,len:0x2fdc
+2026-12-06T23:12:16.013+01:00 entry 0x403cbf1a
+2026-12-06T23:12:16.020+01:00 I (24) boot: ESP-IDF v6.1 2nd stage bootloader
+2026-12-06T23:12:16.021+01:00 I (24) boot: compile time Dec  6 2026 23:11:07
+2026-12-06T23:12:16.021+01:00 I (25) boot: chip revision: v0.4
+2026-12-06T23:12:16.023+01:00 I (25) boot: efuse block revision: v1.2
+2026-12-06T23:12:16.027+01:00 I (28) boot.esp32c3: SPI Speed      : 80MHz
+2026-12-06T23:12:16.031+01:00 I (32) boot.esp32c3: SPI Mode       : DIO
+2026-12-06T23:12:16.035+01:00 I (35) boot.esp32c3: SPI Flash Size : 2MB
+2026-12-06T23:12:16.040+01:00 I (39) boot: Enabling RNG early entropy source...
+2026-12-06T23:12:16.043+01:00 I (44) boot: Partition Table:
+2026-12-06T23:12:16.049+01:00 I (46) boot: ## Label            Usage          Type ST Offset   Length
+2026-12-06T23:12:16.056+01:00 I (53) boot:  0 phy_init         RF data          01 01 0000f000 00001000
+2026-12-06T23:12:16.062+01:00 I (59) boot:  1 factory          factory app      00 00 00010000 00177000
+2026-12-06T23:12:16.068+01:00 I (66) boot:  2 nvs              WiFi data        01 02 00190000 00006000
+2026-12-06T23:12:16.071+01:00 I (72) boot: End of partition table
+2026-12-06T23:12:16.079+01:00 I (75) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=28ff8h (167928) map
+2026-12-06T23:12:16.107+01:00 I (110) esp_image: segment 1: paddr=00039020 vaddr=3fc91000 size=02e7ch ( 11900) load
+2026-12-06T23:12:16.111+01:00 I (113) esp_image: segment 2: paddr=0003bea4 vaddr=40380000 size=04174h ( 16756) load
+2026-12-06T23:12:16.117+01:00 I (117) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=9ca88h (641672) map
+2026-12-06T23:12:16.222+01:00 I (226) esp_image: segment 4: paddr=000dcab0 vaddr=40384174 size=0cd08h ( 52488) load
+2026-12-06T23:12:16.233+01:00 I (236) esp_image: segment 5: paddr=000e97c0 vaddr=50000000 size=00024h (    36) load
+2026-12-06T23:12:16.238+01:00 I (242) boot: Loaded app from partition at offset 0x10000
+2026-12-06T23:12:16.239+01:00 I (242) boot: Disabling RNG early entropy source...
+2026-12-06T23:12:16.249+01:00 I (253) cpu_start: Unicore app
+2026-12-06T23:12:16.259+01:00 I (263) cpu_start: GPIO 20 and 21 are used as console UART I/O pins
+2026-12-06T23:12:16.259+01:00 I (263) cpu_start: Pro cpu start user code
+2026-12-06T23:12:16.260+01:00 I (263) cpu_start: cpu freq: 160000000 Hz
+2026-12-06T23:12:16.264+01:00 I (265) app_init: Application information:
+2026-12-06T23:12:16.269+01:00 I (269) app_init: Project name:     sensor_server
+2026-12-06T23:12:16.273+01:00 I (273) app_init: App version:      b2cab8c
+2026-12-06T23:12:16.278+01:00 I (277) app_init: Compile time:     Dec  6 2026 23:11:12
+2026-12-06T23:12:16.282+01:00 I (282) app_init: ELF file SHA256:  b4d005388...
+2026-12-06T23:12:16.286+01:00 I (286) app_init: ESP-IDF:          v6.1
+2026-12-06T23:12:16.290+01:00 I (290) efuse_init: Min chip rev:     v0.3
+2026-12-06T23:12:16.294+01:00 I (294) efuse_init: Max chip rev:     v1.99
+2026-12-06T23:12:16.298+01:00 I (298) efuse_init: Chip rev:         v0.4
+2026-12-06T23:12:16.304+01:00 I (302) heap_init: Initializing. RAM available for dynamic allocation:
+2026-12-06T23:12:16.309+01:00 I (308) heap_init: At 3FC9B710 len 000248F0 (146 KiB): RAM
+2026-12-06T23:12:16.316+01:00 I (313) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
+2026-12-06T23:12:16.322+01:00 I (319) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM
+2026-12-06T23:12:16.327+01:00 I (325) heap_init: At 50000024 len 00001FC4 (7 KiB): RTCRAM
+2026-12-06T23:12:16.330+01:00 I (332) spi_flash: detected chip: generic
+2026-12-06T23:12:16.333+01:00 I (334) spi_flash: flash io: dio
+2026-12-06T23:12:16.345+01:00 W (337) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+2026-12-06T23:12:16.352+01:00 I (350) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+2026-12-06T23:12:16.358+01:00 I (356) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+2026-12-06T23:12:16.370+01:00 I (371) main_task: Started on CPU0
+2026-12-06T23:12:16.373+01:00 I (371) main_task: Calling app_main()
+2026-12-06T23:12:16.376+01:00 I (371) EXAMPLE: Initializing...
+2026-12-06T23:12:16.381+01:00 I (381) BLE_INIT: BT controller compile version [51d9dfd]
+2026-12-06T23:12:16.386+01:00 I (381) BLE_INIT: Using main XTAL as clock source
+2026-12-06T23:12:16.394+01:00 I (381) BLE_INIT: Feature Config, ADV:1, BLE_50:0, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1
+2026-12-06T23:12:16.398+01:00 I (391) BLE_INIT: Bluetooth MAC: 34:85:18:02:97:86
+2026-12-06T23:12:16.404+01:00 I (401) phy_init: phy_version 1235,8bd8c6fc,Apr 13 2026,18:46:20
+2026-12-06T23:12:16.632+01:00 I (631) EXAMPLE: ESP_BLE_MESH_PROV_REGISTER_COMP_EVT, err_code 0
+2026-12-06T23:12:16.638+01:00 I (641) EXAMPLE: ESP_BLE_MESH_NODE_PROV_ENABLE_COMP_EVT, err_code 0
+2026-12-06T23:12:16.638+01:00 I (641) EXAMPLE: BLE Mesh sensor server initialized
+2026-12-06T23:12:16.641+01:00 I (641) main_task: Returned from app_main()
+2026-12-06T23:12:36.554+01:00 I (20551) EXAMPLE: ESP_BLE_MESH_NODE_PROV_LINK_OPEN_EVT, bearer PB-GATT
+2026-12-06T23:12:37.348+01:00 I (21341) EXAMPLE: ESP_BLE_MESH_NODE_PROV_LINK_CLOSE_EVT, bearer PB-GATT
+2026-12-06T23:12:37.348+01:00 I (21341) EXAMPLE: ESP_BLE_MESH_NODE_PROV_COMPLETE_EVT
+2026-12-06T23:12:37.350+01:00 I (21341) EXAMPLE: net_idx 0x000, addr 0x0005
+2026-12-06T23:12:37.355+01:00 I (21351) EXAMPLE: flags 0x00, iv_index 0x00000000
+2026-12-06T23:12:37.395+01:00 W (21391) BT_HCI: hcif disc complete: hdl 0x2, rsn 0x13 dev_find 1
+2026-12-06T23:12:37.396+01:00 W (21391) BT_BTM: Deleting unpaired device 94:3C:C6:CD:BC:DA
+2026-12-06T23:12:37.877+01:00 I (21871) EXAMPLE: ESP_BLE_MESH_MODEL_OP_APP_KEY_ADD
+2026-12-06T23:12:37.878+01:00 I (21871) EXAMPLE: net_idx 0x0000, app_idx 0x0000
+2026-12-06T23:12:38.061+01:00 I (22061) EXAMPLE: ESP_BLE_MESH_MODEL_OP_MODEL_APP_BIND
+2026-12-06T23:12:38.063+01:00 I (22061) EXAMPLE: elem_addr 0x0005, app_idx 0x0000, cid 0xffff, mod_id 0x1100
+2026-12-06T23:12:38.095+01:00 I (22091) EXAMPLE: ESP_BLE_MESH_MODEL_OP_MODEL_APP_BIND
+2026-12-06T23:12:38.096+01:00 I (22091) EXAMPLE: elem_addr 0x0005, app_idx 0x0000, cid 0xffff, mod_id 0x1101

@@ -1,0 +1,18 @@
+2026-12-06T23:06:42.091+01:00 I (142282) EXAMPLE: Recv onoff message (group 0xc000), element index 0, onoff OFF
+2026-12-06T23:06:42.116+01:00 I (142312) EXAMPLE: Recv onoff message (group 0xc000), element index 1, onoff OFF
+2026-12-06T23:06:42.138+01:00 I (142332) EXAMPLE: Recv onoff message (group 0xc000), element index 2, onoff OFF
+2026-12-06T23:06:44.592+01:00 I (144782) EXAMPLE: Recv onoff message (group 0xc000), element index 0, onoff ON
+2026-12-06T23:06:44.614+01:00 I (144812) EXAMPLE: Recv onoff message (group 0xc000), element index 1, onoff ON
+2026-12-06T23:06:44.638+01:00 I (144832) EXAMPLE: Recv onoff message (group 0xc000), element index 2, onoff ON
+2026-12-06T23:08:23.355+01:00 I (243542) EXAMPLE: Recv onoff message (group 0xc000), element index 1, onoff OFF
+2026-12-06T23:08:23.377+01:00 I (243572) EXAMPLE: Recv onoff message (group 0xc000), element index 2, onoff OFF
+2026-12-06T23:08:25.955+01:00 I (246142) EXAMPLE: Recv onoff message (group 0xc000), element index 1, onoff ON
+2026-12-06T23:08:25.977+01:00 I (246172) EXAMPLE: Recv onoff message (group 0xc000), element index 2, onoff ON
+2026-12-06T23:08:34.935+01:00 I (255142) EXAMPLE: ESP_BLE_MESH_MODEL_OP_MODEL_SUB_ADD
+2026-12-06T23:08:34.944+01:00 I (255142) EXAMPLE: elem_addr 0x0005, sub_addr 0xc000, cid 0xffff, mod_id 0x1000
+2026-12-06T23:08:44.313+01:00 I (264502) EXAMPLE: Recv onoff message (group 0xc000), element index 0, onoff OFF
+2026-12-06T23:08:44.338+01:00 I (264532) EXAMPLE: Recv onoff message (group 0xc000), element index 1, onoff OFF
+2026-12-06T23:08:44.360+01:00 I (264552) EXAMPLE: Recv onoff message (group 0xc000), element index 2, onoff OFF
+2026-12-06T23:08:47.292+01:00 I (267482) EXAMPLE: Recv onoff message (group 0xc000), element index 0, onoff ON
+2026-12-06T23:08:47.315+01:00 I (267512) EXAMPLE: Recv onoff message (group 0xc000), element index 1, onoff ON
+2026-12-06T23:08:47.339+01:00 I (267532) EXAMPLE: Recv onoff message (group 0xc000), element index 2, onoff ON

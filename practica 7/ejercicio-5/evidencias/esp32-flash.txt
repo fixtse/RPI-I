@@ -1,0 +1,4 @@
+Connected to ESP32 on /dev/ttyUSB0:
+Hash of data verified.
+Hash of data verified.
+Hash of data verified.

@@ -1,0 +1,224 @@
+2026-12-06T23:12:00.086+01:00 ets Jul 29 2019 12:21:46
+2026-12-06T23:12:00.091+01:00 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+2026-12-06T23:12:00.091+01:00 configsip: 0, SPIWP:0xee
+2026-12-06T23:12:00.097+01:00 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+2026-12-06T23:12:00.102+01:00 mode:DIO, clock div:2
+2026-12-06T23:12:00.102+01:00 load:0x3fff0040,len:6272
+2026-12-06T23:12:00.110+01:00 load:0x40078000,len:15824
+2026-12-06T23:12:00.110+01:00 load:0x40080400,len:3988
+2026-12-06T23:12:00.110+01:00 entry 0x40080644
+2026-12-06T23:12:00.115+01:00 I (27) boot: ESP-IDF v6.1 2nd stage bootloader
+2026-12-06T23:12:00.121+01:00 I (27) boot: compile time Dec  6 2026 23:11:02
+2026-12-06T23:12:00.121+01:00 I (28) boot: Multicore bootloader
+2026-12-06T23:12:00.127+01:00 I (29) boot: chip revision: v3.0
+2026-12-06T23:12:00.127+01:00 I (31) boot.esp32: SPI Speed      : 40MHz
+2026-12-06T23:12:00.132+01:00 I (35) boot.esp32: SPI Mode       : DIO
+2026-12-06T23:12:00.138+01:00 I (39) boot.esp32: SPI Flash Size : 2MB
+2026-12-06T23:12:00.143+01:00 I (42) boot: Enabling RNG early entropy source...
+2026-12-06T23:12:00.143+01:00 I (47) boot: Partition Table:
+2026-12-06T23:12:00.149+01:00 I (49) boot: ## Label            Usage          Type ST Offset   Length
+2026-12-06T23:12:00.155+01:00 I (56) boot:  0 phy_init         RF data          01 01 0000f000 00001000
+2026-12-06T23:12:00.165+01:00 I (62) boot:  1 factory          factory app      00 00 00010000 00177000
+2026-12-06T23:12:00.171+01:00 I (69) boot:  2 nvs              WiFi data        01 02 00190000 00006000
+2026-12-06T23:12:00.171+01:00 I (75) boot: End of partition table
+2026-12-06T23:12:00.179+01:00 I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=297d8h (169944) map
+2026-12-06T23:12:00.236+01:00 I (147) esp_image: segment 1: paddr=00039800 vaddr=3ffbdb60 size=055a0h ( 21920) load
+2026-12-06T23:12:00.248+01:00 I (155) esp_image: segment 2: paddr=0003eda8 vaddr=40080000 size=01270h (  4720) load
+2026-12-06T23:12:00.254+01:00 I (158) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=88b9ch (560028) map
+2026-12-06T23:12:00.449+01:00 I (360) esp_image: segment 4: paddr=000c8bc4 vaddr=40081270 size=14b04h ( 84740) load
+2026-12-06T23:12:00.484+01:00 I (395) esp_image: segment 5: paddr=000dd6d0 vaddr=50000000 size=00028h (    40) load
+2026-12-06T23:12:00.493+01:00 I (406) boot: Loaded app from partition at offset 0x10000
+2026-12-06T23:12:00.498+01:00 I (406) boot: Disabling RNG early entropy source...
+2026-12-06T23:12:00.503+01:00 I (417) cpu_start: Multicore app
+2026-12-06T23:12:00.516+01:00 I (425) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+2026-12-06T23:12:00.517+01:00 I (425) cpu_start: Pro cpu start user code
+2026-12-06T23:12:00.522+01:00 I (425) cpu_start: cpu freq: 160000000 Hz
+2026-12-06T23:12:00.528+01:00 I (427) app_init: Application information:
+2026-12-06T23:12:00.528+01:00 I (431) app_init: Project name:     sensor_client
+2026-12-06T23:12:00.534+01:00 I (436) app_init: App version:      b2cab8c
+2026-12-06T23:12:00.539+01:00 I (439) app_init: Compile time:     Dec  6 2026 23:11:10
+2026-12-06T23:12:00.544+01:00 I (444) app_init: ELF file SHA256:  898d87ca5...
+2026-12-06T23:12:00.545+01:00 I (449) app_init: ESP-IDF:          v6.1
+2026-12-06T23:12:00.550+01:00 I (452) efuse_init: Min chip rev:     v0.0
+2026-12-06T23:12:00.555+01:00 I (456) efuse_init: Max chip rev:     v3.99
+2026-12-06T23:12:00.561+01:00 I (460) efuse_init: Chip rev:         v3.0
+2026-12-06T23:12:00.566+01:00 I (464) heap_init: Initializing. RAM available for dynamic allocation:
+2026-12-06T23:12:00.572+01:00 I (471) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM
+2026-12-06T23:12:00.573+01:00 I (475) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM
+2026-12-06T23:12:00.578+01:00 I (481) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM
+2026-12-06T23:12:00.584+01:00 I (486) heap_init: At 3FFCB358 len 00014CA8 (83 KiB): DRAM
+2026-12-06T23:12:00.589+01:00 I (491) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+2026-12-06T23:12:00.595+01:00 I (496) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+2026-12-06T23:12:00.600+01:00 I (502) heap_init: At 40095D74 len 0000A28C (40 KiB): IRAM
+2026-12-06T23:12:00.606+01:00 I (509) spi_flash: detected chip: generic
+2026-12-06T23:12:00.606+01:00 I (511) spi_flash: flash io: dio
+2026-12-06T23:12:00.622+01:00 W (514) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+2026-12-06T23:12:00.623+01:00 I (527) coexist: coex firmware version: a830d28
+2026-12-06T23:12:00.628+01:00 I (531) main_task: Started on CPU0
+2026-12-06T23:12:00.633+01:00 I (531) main_task: Calling app_main()
+2026-12-06T23:12:00.633+01:00 I (531) EXAMPLE: Initializing...
+2026-12-06T23:12:00.641+01:00 use esp timer !!!
+2026-12-06T23:12:00.646+01:00 E (551) esp_timer: Task is already initialized
+2026-12-06T23:12:00.647+01:00 I (551) BTDM_INIT: BT controller compile version [4a0f94d]
+2026-12-06T23:12:00.652+01:00 I (551) BTDM_INIT: Bluetooth MAC: 94:3c:c6:cd:bc:da
+2026-12-06T23:12:00.659+01:00 I (561) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+2026-12-06T23:12:01.225+01:00 I (1131) EXAMPLE: ESP_BLE_MESH_PROV_REGISTER_COMP_EVT, err_code 0
+2026-12-06T23:12:01.229+01:00 I (1131) EXAMPLE: ESP_BLE_MESH_PROVISIONER_SET_DEV_UUID_MATCH_COMP_EVT, err_code 0
+2026-12-06T23:12:01.241+01:00 I (1141) EXAMPLE: ESP_BLE_MESH_PROVISIONER_PROV_ENABLE_COMP_EVT, err_code 0
+2026-12-06T23:12:01.247+01:00 I (1141) EXAMPLE: ESP_BLE_MESH_PROVISIONER_ADD_LOCAL_APP_KEY_COMP_EVT, err_code 0
+2026-12-06T23:12:01.252+01:00 I (1151) EXAMPLE: ESP_BLE_MESH_PROVISIONER_BIND_APP_KEY_TO_MODEL_COMP_EVT, err_code 0
+2026-12-06T23:12:01.258+01:00 I (1151) EXAMPLE: BLE Mesh sensor client initialized
+2026-12-06T23:12:01.262+01:00 I (1161) main_task: Returned from app_main()
+2026-12-06T23:12:13.913+01:00 I (13811) EXAMPLE: ESP_BLE_MESH_PROVISIONER_RECV_UNPROV_ADV_PKT_EVT
+2026-12-06T23:12:13.913+01:00 I (13821) Device address: 34 85 18 02 97 86
+2026-12-06T23:12:13.918+01:00 I (13821) EXAMPLE: Address type 0x00, adv type 0x03
+2026-12-06T23:12:13.924+01:00 I (13821) Device UUID: 32 10 34 85 18 02 97 86 00 00 00 00 00 00 00 00
+2026-12-06T23:12:13.929+01:00 I (13821) EXAMPLE: oob info 0x0000, bearer PB-ADV
+2026-12-06T23:12:13.940+01:00 I (13841) EXAMPLE: ESP_BLE_MESH_PROVISIONER_PROV_LINK_OPEN_EVT, bearer PB-ADV
+2026-12-06T23:12:13.945+01:00 I (13841) EXAMPLE: ESP_BLE_MESH_PROVISIONER_ADD_UNPROV_DEV_COMP_EVT, err_code 0
+2026-12-06T23:12:34.228+01:00 ore bootload�ets Jul 29 2019 12:21:46
+2026-12-06T23:12:34.233+01:00 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+2026-12-06T23:12:34.234+01:00 configsip: 0, SPIWP:0xee
+2026-12-06T23:12:34.244+01:00 clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+2026-12-06T23:12:34.245+01:00 mode:DIO, clock div:2
+2026-12-06T23:12:34.245+01:00 load:0x3fff0040,len:6272
+2026-12-06T23:12:34.252+01:00 load:0x40078000,len:15824
+2026-12-06T23:12:34.252+01:00 load:0x40080400,len:3988
+2026-12-06T23:12:34.252+01:00 entry 0x40080644
+2026-12-06T23:12:34.258+01:00 I (27) boot: ESP-IDF v6.1 2nd stage bootloader
+2026-12-06T23:12:34.263+01:00 I (27) boot: compile time Dec  6 2026 23:11:02
+2026-12-06T23:12:34.264+01:00 I (28) boot: Multicore bootloader
+2026-12-06T23:12:34.269+01:00 I (29) boot: chip revision: v3.0
+2026-12-06T23:12:34.274+01:00 I (31) boot.esp32: SPI Speed      : 40MHz
+2026-12-06T23:12:34.275+01:00 I (35) boot.esp32: SPI Mode       : DIO
+2026-12-06T23:12:34.280+01:00 I (39) boot.esp32: SPI Flash Size : 2MB
+2026-12-06T23:12:34.285+01:00 I (42) boot: Enabling RNG early entropy source...
+2026-12-06T23:12:34.286+01:00 I (47) boot: Partition Table:
+2026-12-06T23:12:34.291+01:00 I (49) boot: ## Label            Usage          Type ST Offset   Length
+2026-12-06T23:12:34.302+01:00 I (56) boot:  0 phy_init         RF data          01 01 0000f000 00001000
+2026-12-06T23:12:34.308+01:00 I (62) boot:  1 factory          factory app      00 00 00010000 00177000
+2026-12-06T23:12:34.313+01:00 I (69) boot:  2 nvs              WiFi data        01 02 00190000 00006000
+2026-12-06T23:12:34.314+01:00 I (75) boot: End of partition table
+2026-12-06T23:12:34.322+01:00 I (79) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=297d8h (169944) map
+2026-12-06T23:12:34.380+01:00 I (147) esp_image: segment 1: paddr=00039800 vaddr=3ffbdb60 size=055a0h ( 21920) load
+2026-12-06T23:12:34.391+01:00 I (155) esp_image: segment 2: paddr=0003eda8 vaddr=40080000 size=01270h (  4720) load
+2026-12-06T23:12:34.397+01:00 I (158) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=88b9ch (560028) map
+2026-12-06T23:12:34.593+01:00 I (360) esp_image: segment 4: paddr=000c8bc4 vaddr=40081270 size=14b04h ( 84740) load
+2026-12-06T23:12:34.628+01:00 I (395) esp_image: segment 5: paddr=000dd6d0 vaddr=50000000 size=00028h (    40) load
+2026-12-06T23:12:34.636+01:00 I (406) boot: Loaded app from partition at offset 0x10000
+2026-12-06T23:12:34.642+01:00 I (406) boot: Disabling RNG early entropy source...
+2026-12-06T23:12:34.647+01:00 I (417) cpu_start: Multicore app
+2026-12-06T23:12:34.660+01:00 I (425) cpu_start: GPIO 3 and 1 are used as console UART I/O pins
+2026-12-06T23:12:34.661+01:00 I (425) cpu_start: Pro cpu start user code
+2026-12-06T23:12:34.666+01:00 I (425) cpu_start: cpu freq: 160000000 Hz
+2026-12-06T23:12:34.671+01:00 I (427) app_init: Application information:
+2026-12-06T23:12:34.672+01:00 I (431) app_init: Project name:     sensor_client
+2026-12-06T23:12:34.678+01:00 I (436) app_init: App version:      b2cab8c
+2026-12-06T23:12:34.682+01:00 I (439) app_init: Compile time:     Dec  6 2026 23:11:10
+2026-12-06T23:12:34.688+01:00 I (444) app_init: ELF file SHA256:  898d87ca5...
+2026-12-06T23:12:34.688+01:00 I (449) app_init: ESP-IDF:          v6.1
+2026-12-06T23:12:34.693+01:00 I (452) efuse_init: Min chip rev:     v0.0
+2026-12-06T23:12:34.698+01:00 I (456) efuse_init: Max chip rev:     v3.99
+2026-12-06T23:12:34.704+01:00 I (460) efuse_init: Chip rev:         v3.0
+2026-12-06T23:12:34.710+01:00 I (464) heap_init: Initializing. RAM available for dynamic allocation:
+2026-12-06T23:12:34.715+01:00 I (471) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM
+2026-12-06T23:12:34.715+01:00 I (475) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM
+2026-12-06T23:12:34.721+01:00 I (481) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM
+2026-12-06T23:12:34.727+01:00 I (486) heap_init: At 3FFCB358 len 00014CA8 (83 KiB): DRAM
+2026-12-06T23:12:34.732+01:00 I (491) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM
+2026-12-06T23:12:34.738+01:00 I (496) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM
+2026-12-06T23:12:34.743+01:00 I (502) heap_init: At 40095D74 len 0000A28C (40 KiB): IRAM
+2026-12-06T23:12:34.749+01:00 I (509) spi_flash: detected chip: generic
+2026-12-06T23:12:34.749+01:00 I (511) spi_flash: flash io: dio
+2026-12-06T23:12:34.765+01:00 W (514) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.
+2026-12-06T23:12:34.766+01:00 I (527) coexist: coex firmware version: a830d28
+2026-12-06T23:12:34.771+01:00 I (531) main_task: Started on CPU0
+2026-12-06T23:12:34.776+01:00 I (531) main_task: Calling app_main()
+2026-12-06T23:12:34.777+01:00 I (531) EXAMPLE: Initializing...
+2026-12-06T23:12:34.784+01:00 use esp timer !!!
+2026-12-06T23:12:34.789+01:00 E (551) esp_timer: Task is already initialized
+2026-12-06T23:12:34.790+01:00 I (551) BTDM_INIT: BT controller compile version [4a0f94d]
+2026-12-06T23:12:34.795+01:00 I (551) BTDM_INIT: Bluetooth MAC: 94:3c:c6:cd:bc:da
+2026-12-06T23:12:34.802+01:00 I (561) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06
+2026-12-06T23:12:35.380+01:00 I (1141) EXAMPLE: ESP_BLE_MESH_PROV_REGISTER_COMP_EVT, err_code 0
+2026-12-06T23:12:35.385+01:00 I (1141) EXAMPLE: ESP_BLE_MESH_PROVISIONER_SET_DEV_UUID_MATCH_COMP_EVT, err_code 0
+2026-12-06T23:12:35.396+01:00 I (1151) EXAMPLE: ESP_BLE_MESH_PROVISIONER_PROV_ENABLE_COMP_EVT, err_code 0
+2026-12-06T23:12:35.402+01:00 I (1161) EXAMPLE: ESP_BLE_MESH_PROVISIONER_ADD_LOCAL_APP_KEY_COMP_EVT, err_code 0
+2026-12-06T23:12:35.407+01:00 I (1161) EXAMPLE: ESP_BLE_MESH_PROVISIONER_BIND_APP_KEY_TO_MODEL_COMP_EVT, err_code 0
+2026-12-06T23:12:35.413+01:00 I (1171) EXAMPLE: BLE Mesh sensor client initialized
+2026-12-06T23:12:35.418+01:00 I (1171) main_task: Returned from app_main()
+2026-12-06T23:12:35.424+01:00 I (1181) EXAMPLE: ESP_BLE_MESH_PROVISIONER_RECV_UNPROV_ADV_PKT_EVT
+2026-12-06T23:12:35.429+01:00 I (1181) Device address: 34 85 18 02 97 86
+2026-12-06T23:12:35.430+01:00 I (1181) EXAMPLE: Address type 0x00, adv type 0x00
+2026-12-06T23:12:35.440+01:00 I (1191) Device UUID: 32 10 34 85 18 02 97 86 00 00 00 00 00 00 00 00
+2026-12-06T23:12:35.441+01:00 I (1191) EXAMPLE: oob info 0x0000, bearer PB-GATT
+2026-12-06T23:12:35.449+01:00 I (1211) EXAMPLE: ESP_BLE_MESH_PROVISIONER_ADD_UNPROV_DEV_COMP_EVT, err_code 0
+2026-12-06T23:12:35.543+01:00 W (1311) BT_APPL: drop ind, handle 0x0003 not registered
+2026-12-06T23:12:36.597+01:00 I (2361) EXAMPLE: ESP_BLE_MESH_PROVISIONER_PROV_LINK_OPEN_EVT, bearer PB-GATT
+2026-12-06T23:12:37.381+01:00 W (3141) BT_HCI: hci cmd send: disconnect: hdl 0x0, rsn:0x13
+2026-12-06T23:12:37.386+01:00 W (3151) BT_APPL: gattc_conn_cb: if=3 st=0 id=3 rsn=0x16
+2026-12-06T23:12:37.397+01:00 I (3151) EXAMPLE: node_index 0, primary_addr 0x0005, element_num 1, net_idx 0x000
+2026-12-06T23:12:37.403+01:00 I (3151) uuid: 32 10 34 85 18 02 97 86 00 00 00 00 00 00 00 00
+2026-12-06T23:12:37.408+01:00 I (3161) EXAMPLE: ESP_BLE_MESH_PROVISIONER_PROV_LINK_CLOSE_EVT, bearer PB-GATT, reason 0x16
+2026-12-06T23:12:37.414+01:00 W (3161) BT_HCI: hcif disc complete: hdl 0x0, rsn 0x16 dev_find 1
+2026-12-06T23:12:37.420+01:00 W (3171) BT_BTM: Deleting unpaired device 34:85:18:02:97:86
+2026-12-06T23:12:37.432+01:00 I (3191) EXAMPLE: ESP_BLE_MESH_PROVISIONER_SET_NODE_NAME_COMP_EVT, err_code 0
+2026-12-06T23:12:37.433+01:00 I (3191) EXAMPLE: Node 0 name NODE-00
+2026-12-06T23:12:37.646+01:00 I (3401) EXAMPLE: Config client, event 0, addr 0x0005, opcode 0x8008
+2026-12-06T23:12:37.652+01:00 I (3411) Composition data: e5 02 00 00 00 00 0a 00 03 00 00 00 03 00 00 00
+2026-12-06T23:12:37.653+01:00 I (3411) Composition data: 00 11 01 11
+2026-12-06T23:12:37.663+01:00 I (3411) EXAMPLE: ********************** Composition Data Start **********************
+2026-12-06T23:12:37.669+01:00 I (3421) EXAMPLE: * CID 0x02e5, PID 0x0000, VID 0x0000, CRPL 0x000a, Features 0x0003 *
+2026-12-06T23:12:37.674+01:00 I (3431) EXAMPLE: * Loc 0x0000, NumS 0x03, NumV 0x00 *
+2026-12-06T23:12:37.680+01:00 I (3431) EXAMPLE: * SIG Model ID 0x0000 *
+2026-12-06T23:12:37.680+01:00 I (3431) EXAMPLE: * SIG Model ID 0x1100 *
+2026-12-06T23:12:37.685+01:00 I (3441) EXAMPLE: * SIG Model ID 0x1101 *
+2026-12-06T23:12:37.691+01:00 I (3441) EXAMPLE: *********************** Composition Data End ***********************
+2026-12-06T23:12:37.700+01:00 I (3461) EXAMPLE: ESP_BLE_MESH_PROVISIONER_STORE_NODE_COMP_DATA_COMP_EVT, err_code 0
+2026-12-06T23:12:37.995+01:00 I (3761) EXAMPLE: Config client, event 1, addr 0x0005, opcode 0x0000
+2026-12-06T23:12:38.081+01:00 I (3841) EXAMPLE: Config client, event 1, addr 0x0005, opcode 0x803d
+2026-12-06T23:12:38.165+01:00 I (3921) EXAMPLE: Config client, event 1, addr 0x0005, opcode 0x803d
+2026-12-06T23:12:38.165+01:00 W (3921) EXAMPLE: Provision and config successfully
+2026-12-06T23:13:04.919+01:00 I (30681) EXAMPLE: ESP_BLE_MESH_PROVISIONER_RECV_UNPROV_ADV_PKT_EVT
+2026-12-06T23:13:04.920+01:00 I (30681) Device address: 80 b5 4e db ce 32
+2026-12-06T23:13:04.925+01:00 I (30681) EXAMPLE: Address type 0x00, adv type 0x03
+2026-12-06T23:13:04.931+01:00 I (30681) Device UUID: 32 10 80 b5 4e db ce 32 00 00 00 00 00 00 00 00
+2026-12-06T23:13:04.936+01:00 I (30691) EXAMPLE: oob info 0x0000, bearer PB-ADV
+2026-12-06T23:13:04.948+01:00 I (30711) EXAMPLE: ESP_BLE_MESH_PROVISIONER_PROV_LINK_OPEN_EVT, bearer PB-ADV
+2026-12-06T23:13:04.953+01:00 I (30711) EXAMPLE: ESP_BLE_MESH_PROVISIONER_ADD_UNPROV_DEV_COMP_EVT, err_code 0
+2026-12-06T23:13:07.305+01:00 I (33061) EXAMPLE: node_index 1, primary_addr 0x0006, element_num 1, net_idx 0x000
+2026-12-06T23:13:07.310+01:00 I (33061) uuid: 32 10 80 b5 4e db ce 32 00 00 00 00 00 00 00 00
+2026-12-06T23:13:07.318+01:00 I (33071) EXAMPLE: ESP_BLE_MESH_PROVISIONER_SET_NODE_NAME_COMP_EVT, err_code 0
+2026-12-06T23:13:07.321+01:00 I (33071) EXAMPLE: Node 1 name NODE-01
+2026-12-06T23:13:07.718+01:00 I (33481) EXAMPLE: Config client, event 0, addr 0x0006, opcode 0x8008
+2026-12-06T23:13:07.724+01:00 I (33481) Composition data: e5 02 00 00 00 00 0a 00 03 00 00 00 03 00 00 00
+2026-12-06T23:13:07.724+01:00 I (33481) Composition data: 00 11 01 11
+2026-12-06T23:13:07.735+01:00 I (33481) EXAMPLE: ********************** Composition Data Start **********************
+2026-12-06T23:13:07.741+01:00 I (33491) EXAMPLE: * CID 0x02e5, PID 0x0000, VID 0x0000, CRPL 0x000a, Features 0x0003 *
+2026-12-06T23:13:07.746+01:00 I (33501) EXAMPLE: * Loc 0x0000, NumS 0x03, NumV 0x00 *
+2026-12-06T23:13:07.752+01:00 I (33501) EXAMPLE: * SIG Model ID 0x0000 *
+2026-12-06T23:13:07.752+01:00 I (33511) EXAMPLE: * SIG Model ID 0x1100 *
+2026-12-06T23:13:07.757+01:00 I (33511) EXAMPLE: * SIG Model ID 0x1101 *
+2026-12-06T23:13:07.768+01:00 I (33511) EXAMPLE: *********************** Composition Data End ***********************
+2026-12-06T23:13:07.773+01:00 I (33531) EXAMPLE: ESP_BLE_MESH_PROVISIONER_STORE_NODE_COMP_DATA_COMP_EVT, err_code 0
+2026-12-06T23:13:07.995+01:00 I (33761) EXAMPLE: Config client, event 1, addr 0x0006, opcode 0x0000
+2026-12-06T23:13:08.096+01:00 I (33861) EXAMPLE: Config client, event 1, addr 0x0006, opcode 0x803d
+2026-12-06T23:13:08.243+01:00 I (34001) EXAMPLE: Config client, event 1, addr 0x0006, opcode 0x803d
+2026-12-06T23:13:08.243+01:00 W (34001) EXAMPLE: Provision and config successfully
+2026-12-06T23:13:08.439+01:00 I (34201) EXAMPLE: ESP_BLE_MESH_PROVISIONER_PROV_LINK_CLOSE_EVT, bearer PB-ADV, reason 0x00
+2026-12-06T23:13:33.588+01:00 I (59351) EXAMPLE: Sensor client, event 0, addr 0x0006
+2026-12-06T23:13:33.593+01:00 I (59351) EXAMPLE: Sensor Descriptor Status, opcode 0x0051
+2026-12-06T23:13:33.601+01:00 I (59351) Sensor Descriptor: 56 00 00 00 00 00 00 00 5b 00 00 00 00 00 00 00
+2026-12-06T23:13:36.436+01:00 I (62201) EXAMPLE: Sensor client, event 0, addr 0x0006
+2026-12-06T23:13:36.443+01:00 I (62201) EXAMPLE: Sensor Cadence Status, opcode 0x0057, Sensor Property ID 0x0056
+2026-12-06T23:13:40.981+01:00 I (66741) EXAMPLE: Sensor client, event 0, addr 0x0006
+2026-12-06T23:13:40.989+01:00 I (66751) EXAMPLE: Sensor Settings Status, opcode 0x0058, Sensor Property ID 0x0056
+2026-12-06T23:13:48.822+01:00 I (74581) EXAMPLE: Sensor client, event 0, addr 0x0006
+2026-12-06T23:13:48.827+01:00 I (74591) EXAMPLE: Sensor Status, opcode 0x0052
+2026-12-06T23:13:48.832+01:00 I (74591) Sensor Data: c0 0a 28 60 0b 3c
+2026-12-06T23:13:48.838+01:00 I (74591) EXAMPLE: Format A, length 0x00, Sensor Property ID 0x0056
+2026-12-06T23:13:48.838+01:00 I (74591) Sensor Data: 28
+2026-12-06T23:13:48.844+01:00 I (74591) EXAMPLE: Format A, length 0x00, Sensor Property ID 0x005b
+2026-12-06T23:13:48.847+01:00 I (74601) Sensor Data: 3c
+2026-12-06T23:13:55.810+01:00 I (81571) EXAMPLE: Sensor client, event 0, addr 0x0006
+2026-12-06T23:13:55.817+01:00 I (81571) EXAMPLE: Sensor Series Status, opcode 0x0054, Sensor Property ID 0x0056

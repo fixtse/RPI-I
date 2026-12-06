@@ -1,0 +1,10 @@
+Connected to ESP32-C3 on /dev/ttyACM0:
+Wrote 21152 bytes (13415 compressed) at 0x00000000 in 0.3 seconds (490.0 kbit/s).
+Hash of data verified.
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.0 seconds (3948.0 kbit/s).
+Hash of data verified.
+Wrote 921792 bytes (468230 compressed) at 0x00010000 in 7.0 seconds (1058.3 kbit/s).
+Hash of data verified.
+I (657) EXAMPLE: ESP_BLE_MESH_NODE_PROV_ENABLE_COMP_EVT, err_code 0
+I (657) EXAMPLE: BLE Mesh Node initialized
+I (657) EXAMPLE: net_idx: 0x0000, addr: 0x0002

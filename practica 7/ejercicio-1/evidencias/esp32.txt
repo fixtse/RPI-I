@@ -1,0 +1,11 @@
+Connected to ESP32 on /dev/ttyUSB0:
+Wrote 26176 bytes (16580 compressed) at 0x00001000 in 0.7 seconds (283.6 kbit/s).
+Hash of data verified.
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.0 seconds (538.2 kbit/s).
+Hash of data verified.
+Wrote 828720 bytes (488866 compressed) at 0x00010000 in 12.6 seconds (526.4 kbit/s).
+Hash of data verified.
+E (536) esp_timer: Task is already initialized
+I (1206) EXAMPLE: ESP_BLE_MESH_NODE_PROV_ENABLE_COMP_EVT, err_code 0
+I (1206) EXAMPLE: BLE Mesh Node initialized
+I (1236) EXAMPLE: net_idx: 0x0000, addr: 0x0008
