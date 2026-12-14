@@ -231,7 +231,7 @@ Mientras haces ping a uno de los nodos, vuelve al simulador Cooja y explica lo q
 
 <div align="center">
 
-![imag24](img/imag24.png)
+![imag25](img/imag25.png)
 
 </div>
 
