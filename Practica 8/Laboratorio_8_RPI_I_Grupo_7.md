@@ -222,6 +222,15 @@ Mientras haces ping a uno de los nodos, vuelve al simulador Cooja y explica lo q
 
 <div align="center">
 
+![imag29](img/imag29.png)
+
+
+</div>
+
+</div>
+
+<div align="center">
+
 ![imag24](img/imag24.png)
 
 </div>
@@ -245,6 +254,15 @@ Mientras haces ping a uno de los nodos, vuelve al simulador Cooja y explica lo q
 
 </div>
 
+</div>
+
+<div align="center">
+
+![imag26](img/imag26.png)
+
+
+</div>
+
 
 ### Ejercicio 3
 Crea una red RPL con un router de borde y 10 motas de tipo Cooja. Conéctala a tu red local mediante tunslip6. Asegúrate de que no todos los nodos estén al alcance del router de borde (implementa 3 niveles). Comprueba la conectividad con todas las motas y documenta el proceso.
@@ -256,17 +274,19 @@ Crea una red RPL con un router de borde y 10 motas de tipo Cooja. Conéctala a t
 | **Nivel 2** | Mota 4, Mota 5, Mota 6 | Comunicación mediante el nivel 1 |
 | **Nivel 3** | Mota 7, Mota 8, Mota 9, Mota 10 | Comunicación mediante el nivel 2 |
 
-El análisis de las capturas obtenidas en Wireshark permite comprobar experimentalmente el mecanismo de construcción y mantenimiento de rutas descendentes del protocolo RPL sobre redes 6LoWPAN/IEEE 802.15.4. Tras recibir la información del grafo DODAG, cada nodo de la topología —como se observa en el envío de la mota 11 (fd00::20b:b:b:b) hacia el Border Router (fd00::201:1:1:1)— transmite un mensaje de control DAO (Destination Advertisement Object) con el indicador de confirmación activado (DAO-ACK Request), anunciando su propia dirección global como destino alcanzable (RPL Target) y declarando en la opción Transit Information al nodo de nivel superior seleccionado como padre preferido (en este caso, la mota 7, fd00::207:7:7:7)
-. En respuesta, la raíz del grafo procesa el anuncio y emite un mensaje DAO-ACK (Destination Advertisement Object Acknowledgment) con el mismo identificador de secuencia (Sequence: 32) y estado de aceptación (Status: 0), confirmando que la ruta multisalto ha quedado registrada correctamente en la tabla de enrutamiento para permitir el tráfico bidireccional desde y hacia el exterior de la red inalámbrica
-.
 </div>
 
 <div align="center">
 
-![imag26](img/imag26.png)
+![imag31](img/imag31.png)
 
 
 </div>
+
+El análisis de las capturas obtenidas en Wireshark permite comprobar experimentalmente el mecanismo de construcción y mantenimiento de rutas descendentes del protocolo RPL sobre redes 6LoWPAN/IEEE 802.15.4. Tras recibir la información del grafo DODAG, cada nodo de la topología —como se observa en el envío de la mota 11 (fd00::20b:b:b:b) hacia el Border Router (fd00::201:1:1:1)— transmite un mensaje de control DAO (Destination Advertisement Object) con el indicador de confirmación activado (DAO-ACK Request), anunciando su propia dirección global como destino alcanzable (RPL Target) y declarando en la opción Transit Information al nodo de nivel superior seleccionado como padre preferido (en este caso, la mota 7, fd00::207:7:7:7)
+. En respuesta, la raíz del grafo procesa el anuncio y emite un mensaje DAO-ACK (Destination Advertisement Object Acknowledgment) con el mismo identificador de secuencia (Sequence: 32) y estado de aceptación (Status: 0), confirmando que la ruta multisalto ha quedado registrada correctamente en la tabla de enrutamiento para permitir el tráfico bidireccional desde y hacia el exterior de la red inalámbrica
+.
+
 
 </div>
 
