@@ -142,24 +142,21 @@ estefany@estefany-Dell:~/contiki-ng/tools/serial-io$ ls
 Makefile  serialdump.c  tools-utils.c  tools-utils.h  tunslip6.c
 
 
-
 </div>
 
 <div align="center">
 
-![imag15](img/imag15.png)
+![imag16](img/imag16.png)
 
 </div>
-
 estefany@estefany-Dell:~/contiki-ng/tools serial-io$ nano tunslip6.c
-
 cambiar la variable constant chart *ipaddr: por  char *ipaddr:
 
 </div>
 
 <div align="center">
 
-![imag16](img/imag16.png)
+![imag15](img/imag15.png)
 
 </div>
 
@@ -290,8 +287,6 @@ El análisis de las capturas obtenidas en Wireshark permite comprobar experiment
 ### Ejercicio 4
 
 Con una ejecución de ping activa sobre una mota al alcance directo del router de borde, cambia la posición de dicha mota para que necesite al menos un salto intermedio para llegar a la raíz. Registra el tiempo que tarda RPL en volver a converger el DODAG. Documenta el proceso y tus observaciones.
-
-
 
 </div>
 
