@@ -43,25 +43,146 @@ fe80::6aea:b0b6:c54a:5316/64 — Dirección link-local automática
 
 *Captura del aprovisionamiento del ESP32 mediante SoftAP.*
 
-</div>
-
-<div align="center">
-
-<imag22 src="img/imag2.jpg" alt="imgww" width="300" height="650" />
-
-*Pantalla de la aplicación móvil durante el aprovisionamiento mediante SoftAP.*
 
 </div>
 
 <div align="center">
 
-![imagen25](images/imagen25.png)
+![imag2](img/imag2.png)
 
 *Resultado del aprovisionamiento mediante SoftAP.*
 
 </div>
 
 
+<div align="center">
+
+![imag2](img/imag2.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag2](img/imag2.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag2](img/imag2.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag2](img/imag2.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag3](img/imag3.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag4](img/imag4.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag5](img/imag5.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag6](img/imag6.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag7](img/imag7.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag8](img/imag8.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+
+<div align="center">
+
+![imag9](img/imag9.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag10](img/imag10.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag11](img/imag11.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag12](img/imag12.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag13](img/imag13.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
+
+<div align="center">
+
+![imag14](img/imag14.png)
+
+*Resultado del aprovisionamiento mediante SoftAP.*
+
+</div>
 
 ### Ejercicio 2
 
