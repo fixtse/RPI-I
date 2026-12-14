@@ -278,7 +278,7 @@ Crea una red RPL con un router de borde y 10 motas de tipo Cooja. Conéctala a t
 
 <div align="center">
 
-![imag31](img/imag31.png)
+![imag29](img/imag29.png)
 
 
 </div>
