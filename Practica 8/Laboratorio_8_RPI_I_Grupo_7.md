@@ -294,7 +294,7 @@ Con una ejecución de ping activa sobre una mota al alcance directo del router d
 
 <div align="center">
 
-![imag30](img/imag30.png)
+![imag29](img/imag29.png)
 
 </div>
 Mota 2 → Mota 3 → Border Router
@@ -304,7 +304,7 @@ Mota 2 → Mota 3 → Border Router
 
 <div align="center">
 
-![imag29](img/imag29.png)
+![imag30](img/imag30.png)
 
 </div>
 RPL puede adaptarse a los cambios en la topología de una red de sensores inalámbricos. Cuando una mota pierde la comunicación directa con el Border Router, el protocolo puede seleccionar una ruta alternativa mediante otros nodos de la red.
