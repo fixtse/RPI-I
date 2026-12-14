@@ -101,7 +101,6 @@ Repite los pasos anteriores para crear 4 motas de tipo Cooja que ejecuten el eje
 
 </div>
 
-A continuación, crearemos una conexión SLIP entre la red RPL simulada en Cooja y una máquina externa (ya sea un contenedor Docker o nuestra máquina virtual). Para ello, pulsa en el menú Tools -> Serial Socket (SERVER) y selecciona la mota correspondiente al router de borde (identifícala por su número o tipo):
 
 <div align="center">
 
@@ -109,28 +108,30 @@ A continuación, crearemos una conexión SLIP entre la red RPL simulada en Cooja
 
 </div>
 
-Aparecerá un mensaje como el de la siguiente figura (observa que indica "Listen port: 60001"). Pulsa Start para activar la conexión SLIP (en este caso, iniciar el socket TCP):
+A continuación, crearemos una conexión SLIP entre la red RPL simulada en Cooja y una máquina externa (ya sea un contenedor Docker o nuestra máquina virtual). Para ello, pulsa en el menú Tools -> Serial Socket (SERVER) y selecciona la mota correspondiente al router de borde (identifícala por su número o tipo):
+
+
 
 <div align="center">
 
 ![imag10](img/imag10.png)
 
 </div>
-Finalmente, inicia la simulación pulsando Start/Pause en la ventana principal del simulador. Revisa la ventana Network y la salida de las motas en la ventana Mote output.
+Aparecerá un mensaje como el de la siguiente figura (observa que indica "Listen port: 60001"). Pulsa Start para activar la conexión SLIP (en este caso, iniciar el socket TCP):
+
 
 <div align="center">
 
 ![imag11](img/imag11.png)
 
 </div>
+Finalmente, inicia la simulación pulsando Start/Pause en la ventana principal del simulador. Revisa la ventana Network y la salida de las motas en la ventana Mote output.
 
-#### Asignando el prefijo de red
 
 <div align="center">
 
 ![imag12](img/imag12.png)
 
-*Resultado del aprovisionamiento mediante SoftAP.*
 
 </div>
 
@@ -138,7 +139,6 @@ Finalmente, inicia la simulación pulsando Start/Pause en la ventana principal d
 
 ![imag13](img/imag13.png)
 
-*Resultado del aprovisionamiento mediante SoftAP.*
 
 </div>
 
@@ -146,9 +146,42 @@ Finalmente, inicia la simulación pulsando Start/Pause en la ventana principal d
 
 ![imag14](img/imag14.png)
 
-*Resultado del aprovisionamiento mediante SoftAP.*
+</div>
+
+#### Asignando el prefijo de red
 
 </div>
+
+<div align="center">
+
+![imag15](img/imag15.png)
+
+</div>
+
+</div>
+
+<div align="center">
+
+![imag16](img/imag16.png)
+
+</div>
+
+</div>
+
+<div align="center">
+
+![imag17](img/imag17.png)
+
+</div>
+
+</div>
+
+<div align="center">
+
+![imag18](img/imag18.png)
+
+</div>
+
 
 ### Ejercicio 2
 
