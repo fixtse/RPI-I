@@ -97,6 +97,9 @@ Crea una red RPL con un router de borde y 10 motas de tipo Cooja. Conéctala a t
 | **Nivel 2** | Mota 4, Mota 5, Mota 6 | Comunicación mediante el nivel 1 |
 | **Nivel 3** | Mota 7, Mota 8, Mota 9, Mota 10 | Comunicación mediante el nivel 2 |
 
+El análisis de las capturas obtenidas en Wireshark permite comprobar experimentalmente el mecanismo de construcción y mantenimiento de rutas descendentes del protocolo RPL sobre redes 6LoWPAN/IEEE 802.15.4. Tras recibir la información del grafo DODAG, cada nodo de la topología —como se observa en el envío de la mota 11 (fd00::20b:b:b:b) hacia el Border Router (fd00::201:1:1:1)— transmite un mensaje de control DAO (Destination Advertisement Object) con el indicador de confirmación activado (DAO-ACK Request), anunciando su propia dirección global como destino alcanzable (RPL Target) y declarando en la opción Transit Information al nodo de nivel superior seleccionado como padre preferido (en este caso, la mota 7, fd00::207:7:7:7)
+. En respuesta, la raíz del grafo procesa el anuncio y emite un mensaje DAO-ACK (Destination Advertisement Object Acknowledgment) con el mismo identificador de secuencia (Sequence: 32) y estado de aceptación (Status: 0), confirmando que la ruta multisalto ha quedado registrada correctamente en la tabla de enrutamiento para permitir el tráfico bidireccional desde y hacia el exterior de la red inalámbrica
+.
 </div>
 
 <div align="center">
@@ -116,3 +119,64 @@ Crea una red RPL con un router de borde y 10 motas de tipo Cooja. Conéctala a t
 *Implementación del nivel de seguridad 0 en el código del ejemplo.*
 
 </div>
+
+</div>
+
+<div align="center">
+
+![imag28](img/imag28.png)
+
+*Implementación del nivel de seguridad 0 en el código del ejemplo.*
+
+</div>
+
+### Ejercicio 4
+
+Con una ejecución de ping activa sobre una mota al alcance directo del router de borde, cambia la posición de dicha mota para que necesite al menos un salto intermedio para llegar a la raíz. Registra el tiempo que tarda RPL en volver a converger el DODAG. Documenta el proceso y tus observaciones.
+
+Mota 2 → Mota 3 → Border Router
+
+</div>
+
+<div align="center">
+
+![imag30](img/imag30.png)
+
+*Implementación del nivel de seguridad 0 en el código del ejemplo.*
+
+</div>
+
+RPL puede adaptarse a los cambios en la topología de una red de sensores inalámbricos. Cuando una mota pierde la comunicación directa con el Border Router, el protocolo puede seleccionar una ruta alternativa mediante otros nodos de la red.
+
+El tiempo de reconvergencia depende de factores como la calidad del enlace, los temporizadores de RPL y la nueva topología de la red.
+
+| Suceso                             | Tiempo |
+|------------------------------------|--------|
+| Se mueve la mota                   | 20.1 s   |
+| Se pierde la conectividad/tiempo alto | 108 s   |
+| Se recupera la conectividad        | 29 s   |
+| **Tiempo de reconvergencia observado** | **9 s** |
+
+
+### Ejercicio 5
+
+Captura los mensajes enviados por los nodos de la nueva red en un archivo .pcap. Analiza y reporta el tráfico RPL generado durante el proceso de construcción del DAG. A partir de esta información, deduce la topología de la red, identificando el padre preferente de cada nodo.
+
+icmpv6.type == 155
+Este filtro permite localizar los mensajes de control RPL.
+
+- DODAGID: identifica el DODAG al que pertenece el nodo.
+- Rank: indica la posición del nodo dentro del DODAG.
+- DODAG Version: permite observar cambios en la versión del DAG.
+- IPv6 Source Address: identifica qué nodo ha enviado el DIO.
+
+### Construir la topología
+
+Con la información obtenida, completa una tabla como esta:
+
+| Nodo          | Dirección IPv6   | Padre preferente | Rank            |
+|---------------|------------------|------------------|-----------------|
+| Border Router | Dirección del BR | Ninguno          | 256 (ejemplo)   |
+| Mota 1        | Dirección IPv6   | Por identificar  | Por identificar |
+| Mota 2        | Dirección IPv6   | Por identificar  | Por identificar |
+| Mota 3        | Dirección IPv6   | Por identificar  | Por identificar |

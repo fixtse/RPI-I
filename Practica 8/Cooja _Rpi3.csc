@@ -2,6 +2,7 @@
 <simconf version="2023090101">
   <simulation>
     <title>RPI1</title>
+    <speedlimit>2.0</speedlimit>
     <randomseed>123456</randomseed>
     <motedelay_us>1000000</motedelay_us>
     <radiomedium>
@@ -38,7 +39,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="84.44090671603406" y="98.92295496052196" />
+          <pos x="73.94783909116322" y="91.05315424186882" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -92,7 +93,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="125.0" y="90.0" />
+          <pos x="95.70685288056886" y="76.00924316683891" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -102,7 +103,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="130.0" y="100.0" />
+          <pos x="74.911394969428" y="110.49306762487082" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -112,7 +113,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="125.0" y="110.0" />
+          <pos x="121.50231079170975" y="93.82318741165747" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -122,7 +123,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="165.0" y="90.0" />
+          <pos x="146.63713165647601" y="90.87442230207255" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -132,7 +133,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="170.0" y="100.0" />
+          <pos x="138.95800827642373" y="108.7442230207257" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -142,7 +143,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="165.0" y="110.0" />
+          <pos x="163.6883665468911" y="103.879043885492" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -152,7 +153,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="205.0" y="85.0" />
+          <pos x="203.25115539585485" y="83.25115539585485" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -162,7 +163,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="210.0" y="95.0" />
+          <pos x="203.87904388549202" y="99.37211151036286" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -172,7 +173,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="210.0" y="105.0" />
+          <pos x="195.57203201580256" y="111.99537841658056" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -182,7 +183,7 @@
       <mote>
         <interface_config>
           org.contikios.cooja.interfaces.Position
-          <pos x="205.0" y="115.0" />
+          <pos x="182.26502014611316" y="130.30239028627" />
         </interface_config>
         <interface_config>
           org.contikios.cooja.contikimote.interfaces.ContikiMoteID
@@ -199,9 +200,9 @@
       <skin>org.contikios.cooja.plugins.skins.GridVisualizerSkin</skin>
       <skin>org.contikios.cooja.plugins.skins.TrafficVisualizerSkin</skin>
       <skin>org.contikios.cooja.plugins.skins.UDGMVisualizerSkin</skin>
-      <viewport>2.2872243711757645 0.0 0.0 2.2872243711757645 -83.22620885600148 -16.144898069820627</viewport>
+      <viewport>2.2872243711757645 0.0 0.0 2.2872243711757645 -90.22620885600145 -32.14489806982063</viewport>
     </plugin_config>
-    <bounds x="10" y="31" height="400" width="428" z="3" />
+    <bounds x="10" y="31" height="400" width="428" />
   </plugin>
   <plugin>
     org.contikios.cooja.plugins.LogListener
@@ -210,7 +211,7 @@
       <formatted_time />
       <coloring />
     </plugin_config>
-    <bounds x="438" y="13" height="240" width="869" z="1" />
+    <bounds x="438" y="13" height="321" width="869" z="3" />
   </plugin>
   <plugin>
     org.contikios.cooja.plugins.TimeLine
@@ -248,7 +249,7 @@
       <port>60001</port>
       <bound>true</bound>
     </plugin_config>
-    <bounds x="0" y="0" height="126" width="362" />
+    <bounds x="0" y="0" height="126" width="362" z="1" />
   </plugin>
   <plugin>
     org.contikios.cooja.plugins.RadioLogger
