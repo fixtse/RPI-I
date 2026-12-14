@@ -34,7 +34,9 @@ estefany@estefany-Dell:~/contiki-ng/tools/serial-io$ sudo ./tunslip6 -a 127.0.0.
 
 
 aaaa::1/64 — Dirección global
+
 fe80::1/64 — Dirección link-local
+
 fe80::6aea:b0b6:c54a:5316/64 — Dirección link-local automática
 
 
