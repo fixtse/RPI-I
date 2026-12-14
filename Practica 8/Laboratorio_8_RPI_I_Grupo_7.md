@@ -40,23 +40,24 @@ fe80::1/64 — Dirección link-local
 fe80::6aea:b0b6:c54a:5316/64 — Dirección link-local automática
 
 
+Primero, selecciona la opción File -> New simulation. Selecciona UDGM como modelo de radio para simular las comunicaciones inalámbricas e introduce el nombre de la simulación. Presiona Create y se abrirá la ventana de simulación:
 
 <div align="center">
 
 ![imag1](img/imag1.png)
 
-*Captura del aprovisionamiento del ESP32 mediante SoftAP.*
-
 
 </div>
+
 
 <div align="center">
 
 ![imag2](img/imag2.png)
 
-*Resultado del aprovisionamiento mediante SoftAP.*
-
 </div>
+
+En el menú Motes (mote = nodo de sensor simulado), selecciona Add motes -> Create new mote type y elige el tipo de mota Cooja. Luego selecciona como código fuente el archivo del ejemplo para el router de borde: examples/rpl-border-router/rpl-border-router.c:
+
 
 
 <div align="center">
@@ -71,7 +72,6 @@ fe80::6aea:b0b6:c54a:5316/64 — Dirección link-local automática
 
 ![imag4](img/imag4.png)
 
-*Resultado del aprovisionamiento mediante SoftAP.*
 
 </div>
 
@@ -79,10 +79,9 @@ fe80::6aea:b0b6:c54a:5316/64 — Dirección link-local automática
 
 ![imag5](img/imag5.png)
 
-*Resultado del aprovisionamiento mediante SoftAP.*
 
 </div>
-
+Pulsa en Compile, luego en Create y añade una única mota de este tipo.
 <div align="center">
 
 ![imag6](img/imag6.png)
