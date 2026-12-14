@@ -91,42 +91,40 @@ Pulsa en Compile, luego en Create y añade una única mota de este tipo.
 
 ![imag7](img/imag7.png)
 
-*
-
 </div>
+
+Repite los pasos anteriores para crear 4 motas de tipo Cooja que ejecuten el ejemplo hello-world.c. Distribúyelas por la simulación, asegurándote de que no todas estén al alcance directo del router de borde pero que puedan llegar a este pasando a través de otros nodos que sí estén dentro de su rango:
 
 <div align="center">
 
 ![imag8](img/imag8.png)
 
-*Resultado del aprovisionamiento mediante SoftAP.*
-
 </div>
 
+A continuación, crearemos una conexión SLIP entre la red RPL simulada en Cooja y una máquina externa (ya sea un contenedor Docker o nuestra máquina virtual). Para ello, pulsa en el menú Tools -> Serial Socket (SERVER) y selecciona la mota correspondiente al router de borde (identifícala por su número o tipo):
 
 <div align="center">
 
 ![imag9](img/imag9.png)
 
-*Resultado del aprovisionamiento mediante SoftAP.*
-
 </div>
+
+Aparecerá un mensaje como el de la siguiente figura (observa que indica "Listen port: 60001"). Pulsa Start para activar la conexión SLIP (en este caso, iniciar el socket TCP):
 
 <div align="center">
 
 ![imag10](img/imag10.png)
 
-*Resultado del aprovisionamiento mediante SoftAP.*
-
 </div>
+Finalmente, inicia la simulación pulsando Start/Pause en la ventana principal del simulador. Revisa la ventana Network y la salida de las motas en la ventana Mote output.
 
 <div align="center">
 
 ![imag11](img/imag11.png)
 
-*Resultado del aprovisionamiento mediante SoftAP.*
-
 </div>
+
+#### Asignando el prefijo de red
 
 <div align="center">
 
