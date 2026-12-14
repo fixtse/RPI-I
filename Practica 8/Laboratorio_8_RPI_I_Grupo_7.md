@@ -39,7 +39,7 @@ fe80::6aea:b0b6:c54a:5316/64 — Dirección link-local automática
 
 <div align="center">
 
-![img](img/img1.png)
+![imag1](img/imag1.png)
 
 *Captura del aprovisionamiento del ESP32 mediante SoftAP.*
 
@@ -47,7 +47,7 @@ fe80::6aea:b0b6:c54a:5316/64 — Dirección link-local automática
 
 <div align="center">
 
-<img src="img/img22.jpg" alt="imgww" width="300" height="650" />
+<imag22 src="img/imag2.jpg" alt="imgww" width="300" height="650" />
 
 *Pantalla de la aplicación móvil durante el aprovisionamiento mediante SoftAP.*
 
