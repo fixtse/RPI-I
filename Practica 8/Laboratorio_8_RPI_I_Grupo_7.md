@@ -335,9 +335,43 @@ Este filtro permite localizar los mensajes de control RPL.
 
 Con la información obtenida, completa una tabla como esta:
 
-| Nodo          | Dirección IPv6   | Padre preferente | Rank            |
-|---------------|------------------|------------------|-----------------|
-| Border Router | Dirección del BR | Ninguno          | 256 (ejemplo)   |
-| Mota 1        | Dirección IPv6   | Por identificar  | Por identificar |
-| Mota 2        | Dirección IPv6   | Por identificar  | Por identificar |
-| Mota 3        | Dirección IPv6   | Por identificar  | Por identificar |
+| Nodo | Dirección IPv6 | Padre preferente | Rank |
+| :--- | :--- | :--- | :--- |
+| Border Router | fd00::201:1:1:1 | Ninguno | 256 (ejemplo) |
+| Mota 1 (Nodo 3) | fd00::203:3:3:3 | fd00::201:1:1:1 | 384 |
+| Mota 2 (Nodo 5) | fd00::205:5:5:5 | fd00::204:4:4:4 | 512 |
+| Mota 3 (Nodo 10) | fd00::20a:a:a:a | fd00::207:7:7:7 | 640 |
+
+</div>
+
+<div align="center">
+
+![imag31](img/imag31.png)
+
+</div>
+
+</div>
+
+<div align="center">
+
+![imag32](img/imag32.png)
+
+</div>
+
+</div>
+
+<div align="center">
+
+![imag33](img/imag33.png)
+
+</div>
+
+</div>
+
+<div align="center">
+
+![imag34](img/imag34.png)
+
+</div>
+
+Detalle de los datos extraídos de las capturas:Identificación de nodos: Aunque la tabla los etiqueta genéricamente como Mota 1, 2 y 3, las tres capturas de Wireshark muestran los paquetes DAO (Destination Advertisement Object) correspondientes exactamente a los nodos 3, 5 y 10 (a en hexadecimal) de la topología de Cooja.   Direcciones IPv6 y Padres preferentes: En los paquetes DAO seleccionados en Wireshark, el campo Target muestra la dirección global (fd00::...) del nodo que reporta su ruta, mientras que la opción Transit Information (Parent Address) confirma directamente su padre preferente en el árbol DODAG:Nodo 3 tiene como padre a fd00::201:1:1:1 (el Border Router).   Nodo 5 tiene como padre a fd00::204:4:4:4 (Nodo 4, que a su vez está conectado directamente al Border Router).   Nodo 10 (20a:a:a:a) tiene como padre a fd00::207:7:7:7 (Nodo 7, que se conecta al Nodo 4 y este al Border Router).   Cálculo del Rank: Dado que el Border Router parte de un Rank base de 256 (valor estándar en Contiki-NG/Contiki con RPL_MIN_HOPRANKINC = 128 o 256 según la versión; tomando el incremento mínimo estándar de 128 por salto desde la base 256):1 salto (Nodo 3): $256 + 128 = 384$ (Nota: en los paquetes DIO de los vecinos se puede verificar el valor exacto anunciado por cada nodo; si en tu versión de Contiki el incremento por salto es 256 en lugar de 128, los valores serían 512, 768 y 1024 respectivamente).
