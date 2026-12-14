@@ -20,19 +20,6 @@ Número de laboratorio: 8
 
 Documenta con capturas de pantalla tanto la configuración que vas a realizar a continuación como el resultado final que muestre el simulador.
 
-
-estefany@estefany-Dell:~$ cd ~/contiki-ng/tools/serial-io
-
-estefany@estefany-Dell:~/contiki-ng/tools/serial-io$ ls
-
-Makefile  serialdump.c  tools-utils.c  tools-utils.h  tunslip6.c
-
-estefany@estefany-Dell:~/contiki-ng/tools/serial-io$ nano tunslip6.c
-
-estefany@estefany-Dell:~/contiki-ng/tools/serial-io$ sudo ./tunslip6 -a 127.0.0.1 -p 60001 fd00::1/64
-
-
-
 aaaa::1/64 — Dirección global
 
 fe80::1/64 — Dirección link-local
@@ -110,8 +97,6 @@ Repite los pasos anteriores para crear 4 motas de tipo Cooja que ejecuten el eje
 
 A continuación, crearemos una conexión SLIP entre la red RPL simulada en Cooja y una máquina externa (ya sea un contenedor Docker o nuestra máquina virtual). Para ello, pulsa en el menú Tools -> Serial Socket (SERVER) y selecciona la mota correspondiente al router de borde (identifícala por su número o tipo):
 
-
-
 <div align="center">
 
 ![imag10](img/imag10.png)
@@ -150,6 +135,14 @@ Finalmente, inicia la simulación pulsando Start/Pause en la ventana principal d
 
 #### Asignando el prefijo de red
 
+estefany@estefany-Dell:~$ cd ~/contiki-ng/tools/serial-io
+
+estefany@estefany-Dell:~/contiki-ng/tools/serial-io$ ls
+
+Makefile  serialdump.c  tools-utils.c  tools-utils.h  tunslip6.c
+
+
+
 </div>
 
 <div align="center">
@@ -157,6 +150,10 @@ Finalmente, inicia la simulación pulsando Start/Pause en la ventana principal d
 ![imag15](img/imag15.png)
 
 </div>
+
+estefany@estefany-Dell:~/contiki-ng/tools serial-io$ nano tunslip6.c
+
+cambiar la variable constant chart *ipaddr: por  char *ipaddr:
 
 </div>
 
@@ -166,6 +163,19 @@ Finalmente, inicia la simulación pulsando Start/Pause en la ventana principal d
 
 </div>
 
+
+estefany@estefany-Dell:~/contiki-ng/tools/serial-io$ sudo ./tunslip6 -a 127.0.0.1 -p 60001 fd00::1/64
+
+</div>
+
+<div align="center">
+
+![imag22](img/imag22.png)
+
+</div>
+
+Vuelve al simulador Cooja y observa el mensaje que ha aparecido en la ventana Serial Socket (SERVER) (apartado status). "Cliente Conectao"
+
 </div>
 
 <div align="center">
@@ -173,6 +183,10 @@ Finalmente, inicia la simulación pulsando Start/Pause en la ventana principal d
 ![imag17](img/imag17.png)
 
 </div>
+
+#### Verificación de resultados
+
+Conexión realizada verificacion de mensajes Hello world de los nodos mote
 
 </div>
 
@@ -182,12 +196,39 @@ Finalmente, inicia la simulación pulsando Start/Pause en la ventana principal d
 
 </div>
 
+En el mote interface viewer se observa las ips correspondientes de cada mote 
+</div>
+
+<div align="center">
+
+![imag20](img/imag20.png)
+
+</div>
+
+Validación con ping cada ip 
+
+</div>
+
+<div align="center">
+
+![imag21](img/imag21.png)
+
+</div>
 
 ### Ejercicio 2
 
 Mientras haces ping a uno de los nodos, vuelve al simulador Cooja y explica lo que ocurre en la ventana Network. Ajusta la velocidad de simulación a 1X para poder seguir la transmisión en tiempo real.
 
 ### Desglose detallado de la captura
+
+</div>
+
+<div align="center">
+
+![imag24](img/imag24.png)
+
+</div>
+
 
 * **Paquete seleccionado (Nº 43, `t = 20.959000 s`):**
   * Es un mensaje **ICMPv6 RPL Control (Destination Advertisement Object Acknowledgment - DAO-ACK)** enviado desde el Border Router (`::201:1:1:1`) hacia el nodo 5 (`::205:5:5:5`).
@@ -204,8 +245,6 @@ Mientras haces ping a uno de los nodos, vuelve al simulador Cooja y explica lo q
 <div align="center">
 
 ![imag25](img/imag25.png)
-
-*Implementación del nivel de seguridad 0 en el código del ejemplo.*
 
 </div>
 
@@ -229,7 +268,6 @@ El análisis de las capturas obtenidas en Wireshark permite comprobar experiment
 
 ![imag26](img/imag26.png)
 
-*Implementación del nivel de seguridad 0 en el código del ejemplo.*
 
 </div>
 
@@ -239,8 +277,6 @@ El análisis de las capturas obtenidas en Wireshark permite comprobar experiment
 
 ![imag27](img/imag27.png)
 
-*Implementación del nivel de seguridad 0 en el código del ejemplo.*
-
 </div>
 
 </div>
@@ -249,15 +285,13 @@ El análisis de las capturas obtenidas en Wireshark permite comprobar experiment
 
 ![imag28](img/imag28.png)
 
-*Implementación del nivel de seguridad 0 en el código del ejemplo.*
-
 </div>
 
 ### Ejercicio 4
 
 Con una ejecución de ping activa sobre una mota al alcance directo del router de borde, cambia la posición de dicha mota para que necesite al menos un salto intermedio para llegar a la raíz. Registra el tiempo que tarda RPL en volver a converger el DODAG. Documenta el proceso y tus observaciones.
 
-Mota 2 → Mota 3 → Border Router
+
 
 </div>
 
@@ -265,10 +299,17 @@ Mota 2 → Mota 3 → Border Router
 
 ![imag30](img/imag30.png)
 
-*Implementación del nivel de seguridad 0 en el código del ejemplo.*
+</div>
+Mota 2 → Mota 3 → Border Router
+
 
 </div>
 
+<div align="center">
+
+![imag29](img/imag29.png)
+
+</div>
 RPL puede adaptarse a los cambios en la topología de una red de sensores inalámbricos. Cuando una mota pierde la comunicación directa con el Border Router, el protocolo puede seleccionar una ruta alternativa mediante otros nodos de la red.
 
 El tiempo de reconvergencia depende de factores como la calidad del enlace, los temporizadores de RPL y la nueva topología de la red.
