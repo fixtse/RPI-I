@@ -24,7 +24,10 @@ Documenta con capturas de pantalla tanto la configuración que vas a realizar a 
 estefany@estefany-Dell:~$ cd ~/contiki-ng/tools/serial-io
 estefany@estefany-Dell:~/contiki-ng/tools/serial-io$ ls
 Makefile  serialdump.c  tools-utils.c  tools-utils.h  tunslip6.c
+
 estefany@estefany-Dell:~/contiki-ng/tools/serial-io$ nano tunslip6.c
+
+estefany@estefany-Dell:~/contiki-ng/tools/serial-io$ sudo ./tunslip6 -a 127.0.0.1 -p 60001 fd00::1/64
 
 
 
