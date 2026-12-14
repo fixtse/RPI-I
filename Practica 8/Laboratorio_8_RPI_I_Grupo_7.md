@@ -57,38 +57,6 @@ fe80::6aea:b0b6:c54a:5316/64 — Dirección link-local automática
 
 <div align="center">
 
-![imag2](img/imag2.png)
-
-*Resultado del aprovisionamiento mediante SoftAP.*
-
-</div>
-
-<div align="center">
-
-![imag2](img/imag2.png)
-
-*Resultado del aprovisionamiento mediante SoftAP.*
-
-</div>
-
-<div align="center">
-
-![imag2](img/imag2.png)
-
-*Resultado del aprovisionamiento mediante SoftAP.*
-
-</div>
-
-<div align="center">
-
-![imag2](img/imag2.png)
-
-*Resultado del aprovisionamiento mediante SoftAP.*
-
-</div>
-
-<div align="center">
-
 ![imag3](img/imag3.png)
 
 *Resultado del aprovisionamiento mediante SoftAP.*
