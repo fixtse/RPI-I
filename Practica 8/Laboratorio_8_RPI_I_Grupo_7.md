@@ -222,7 +222,7 @@ Mientras haces ping a uno de los nodos, vuelve al simulador Cooja y explica lo q
 
 <div align="center">
 
-![imag29](img/imag29.png)
+![imag26](img/imag26.png)
 
 
 </div>
@@ -245,24 +245,6 @@ Mientras haces ping a uno de los nodos, vuelve al simulador Cooja y explica lo q
 * **Detalles del mensaje DAO-ACK (Panel ICMPv6):**
   * **Tipo y código:** `Type: RPL Control (155)` y `Code: 3 (Destination Advertisement Object Acknowledgment)`.
   * **Secuencia y estado:** `DAO-ACK Sequence: 241` y `Status: 0` (el valor `0` significa aceptación incondicional: el router ha registrado con éxito la ruta hacia el nodo 5 en su tabla de enrutamiento)[cite: 7].
-
-  </div>
-
-<div align="center">
-
-![imag25](img/imag25.png)
-
-</div>
-
-</div>
-
-<div align="center">
-
-![imag26](img/imag26.png)
-
-
-</div>
-
 
 ### Ejercicio 3
 Crea una red RPL con un router de borde y 10 motas de tipo Cooja. Conéctala a tu red local mediante tunslip6. Asegúrate de que no todos los nodos estén al alcance del router de borde (implementa 3 niveles). Comprueba la conectividad con todas las motas y documenta el proceso.
