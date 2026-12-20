@@ -1,0 +1,17 @@
+{
+    "idf.currentSetup": "/home/estefany/.espressif/v6.1/esp-idf",
+    "idf.openOcdConfigs": [
+        "board/esp32c3-builtin.cfg"
+    ],
+    "idf.customExtraVars": {
+        "IDF_TARGET": "esp32c3"
+    },
+    "clangd.path": "/home/estefany/.espressif/tools/esp-clangd/esp-21.1.3_20260408/esp-clangd/bin/clangd",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=/home/estefany/RPI-I/practica 9/hello_world_in_c/build"
+    ],
+    "idf.port": "/dev/ttyACM0",
+    "idf.flashType": "UART"
+}
